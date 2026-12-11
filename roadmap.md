@@ -1,8 +1,8 @@
 # Scartigo grocery dashboard redesign
-- [ ] Apply the new green/orange style and grocery navigation without deleting existing routes.
-- [ ] Add isolated, persistent grocery demo data and Admin/Cashier presentation roles.
-- [ ] Build overview tabs, charts, attention widgets, and working widget controls.
+- [ ] Apply the green/orange style and grocery navigation while preserving existing routes.
+- [ ] Connect isolated grocery demo data and presentation-only Admin/Cashier access.
+- [ ] Build the grocery overview, charts, and working widget controls.
 - [ ] Complete products, QR labels, inventory, offers, orders, and cash verification.
 - [ ] Complete customers, payments, notifications, reports, and store settings.
 - [ ] Add data-driven mock Scart AI tools and command search.
-- [ ] Test preservation rules and key workflows on desktop and mobile.
+- [ ] Verify preservation rules and grocery workflows on desktop and mobile.

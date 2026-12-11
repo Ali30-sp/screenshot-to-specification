@@ -11,3 +11,4 @@
 
 - Keep the existing Scartigo services unchanged; HR demo state lives in a separate client-side context so presentation work cannot change store data or authentication.
 - HR section views share the `/admin/hr/$section` route and reusable table controls; store routes remain independently accessible.
+- Keep grocery presentation data in `src/lib/mart` and serve its tools through `/admin/store/$section`; do not couple it to the original Scartigo store services, so demos cannot overwrite established store records.
